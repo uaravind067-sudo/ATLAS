@@ -1,1 +1,5 @@
 /target
+/target
+*.exe
+*.pdb
+src/Untitled-1.rs
